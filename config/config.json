@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "truth_product": "igs1",
+  "archive_base_url": "https://chapman.upc.es/irtg/.ionex",
+  "code_base_url": "http://ftp.aiub.unibe.ch/CODE",
+  "omni_base_url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni",
+  "coefficients": "data/coefficients_igs1.npz",
+  "omni": "data/omni_hourly.npz",
+  "train_start": "2021-12-25",
+  "history_hours": 24,
+  "lead_hours": 24,
+  "nmax": 15,
+  "n_coefficients": 256,
+  "drivers": ["f107", "kp", "dst", "ae", "bz", "ey", "pdyn", "vsw"],
+  "arms": {
+    "m1": {"train_end": "2024-04-30", "drivers": false, "note": "full record, no solar-wind drivers"},
+    "m2": {"train_end": "2022-12-31", "drivers": false, "note": "frozen in 2022"},
+    "m3": {"train_end": "2024-04-30", "drivers": true, "note": "full record with solar-wind drivers"}
+  },
+  "seeds": [0, 1, 2, 3, 4],
+  "split": {"mode": "v2", "val_days": 120, "stride_hours": 2},
+  "residual": true,
+  "storm_windows": {
+    "may2024": ["2024-05-09T00", "2024-05-14T00"],
+    "oct2024": ["2024-10-08T00", "2024-10-13T00"]
+  },
+  "extra_windows_file": "results/storm_windows.json",
+  "storm_selection": {"after": "2024-05-15", "until": "2025-12-31", "dst_min_nt": -100,
+                      "days_before_min": 2, "length_days": 5,
+                      "quiet_max_abs_dst_nt": 30, "n_quiet": 2},
+  "model": {"hidden": 96, "head_hidden": 64, "embedding": 16, "batch": 128,
+            "learning_rate": 0.002, "weight_decay": 1e-05, "epochs": 40},
+  "bootstrap": {"resamples": 2000, "block_hours": 24},
+  "scoring": {"area_weighted": true}
+}

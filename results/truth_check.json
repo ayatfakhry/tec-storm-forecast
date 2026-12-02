@@ -1,0 +1,8 @@
+{
+ "jump_threshold_tecu": 15.0,
+ "suspect_windows": {
+  "storm20251106": 107.24709493594007,
+  "storm20251112": 183.7446087901796
+ },
+ "n_jumps": 82
+}

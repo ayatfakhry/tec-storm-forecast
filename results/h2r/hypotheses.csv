@@ -1,0 +1,19 @@
+hypothesis,window,rule,value,ci_lo,ci_hi,status,detail
+H1,may2024,"gain of M1 over persistence, leads 1-6, main phase >= 5 %",0.4274097990142154,0.3343943050330015,0.4297522052728737,pass,"m1 11.87 vs persistence 20.72 TECU, 98 issues, 48 cells"
+H2,may2024,"gain of M1 over persistence, leads 12-24, main phase <= 2 % (degradation reproduced)",0.464922970112185,0.24984682681493786,0.46664731138615256,fail,"m1 14.66 vs persistence 27.41 TECU, 98 issues, 104 cells"
+H3,may2024,"gain of M3 over M1, leads 12-24, main phase >= 10 %",0.01276198164814002,0.008245546944459226,0.040174945940921525,fail,"m3 14.48 vs m1 14.66 TECU, 98 issues, 104 cells"
+H4,may2024,M2 worse than M1 at every lead (all hours),-0.147578696608053,nan,nan,pass,M2 worse at 24 of 24 leads; mean gain of M2 over M1 -14.8 %
+H1,oct2024,"gain of M1 over persistence, leads 1-6, main phase >= 5 %",0.5366687141304585,0.26383659801226456,0.5367334536072232,pass,"m1 11.35 vs persistence 24.50 TECU, 105 issues, 48 cells"
+H2,oct2024,"gain of M1 over persistence, leads 12-24, main phase <= 2 % (degradation reproduced)",0.5640193166501217,0.4117099495363792,0.5740132355512488,fail,"m1 14.26 vs persistence 32.71 TECU, 105 issues, 104 cells"
+H3,oct2024,"gain of M3 over M1, leads 12-24, main phase >= 10 %",0.015693809696643246,0.007924718080455362,0.01844553787878489,fail,"m3 14.04 vs m1 14.26 TECU, 105 issues, 104 cells"
+H4,oct2024,M2 worse than M1 at every lead (all hours),-0.28770347312182193,nan,nan,pass,M2 worse at 24 of 24 leads; mean gain of M2 over M1 -28.8 %
+H4,both,"worse at every lead in both storms, gap larger in October",nan,nan,nan,pass,gap larger in October: True
+H2r,may2024,"M1 worse than CODE c1pg at leads 9-24, storm phases (degradation reproduced if gain < 0)",-0.004831090626686851,-0.18215889166670607,0.08968153189814931,pass,"m1 11.95 vs c1pg 11.89 TECU, 98 issues, 1123 cells"
+H5,may2024,"gain of M1 over damped persistence, leads 1-6, storm phases >= -2 %",-0.0009415472243461398,-0.007437397824195097,0.006012071691250287,pass,"m1 8.82 vs damped_anomaly_train 8.81 TECU, 98 issues, 351 cells"
+H6,may2024,"gain of M1 over diurnal persistence, leads 19-24, storm phases >= 10 %",0.04681120975157249,-0.04950924364268561,0.1391495635065662,fail,"m1 11.17 vs diurnal_persistence 11.72 TECU, 98 issues, 438 cells"
+H7,may2024,"gain of M3 over M1, leads 12-24, storm phases >= 10 %, interval above 0, and above twice the seed spread",-0.003422605155867453,-0.009746512492869064,0.0009779120356872171,fail,"M3 11.87 vs M1 11.83 TECU; seed-pair gains [-0.015, 0.004], spread 0.014"
+H2r,oct2024,"M1 worse than CODE c1pg at leads 9-24, storm phases (degradation reproduced if gain < 0)",0.08947082613651902,-0.26719823904829476,0.14343903558526172,fail,"m1 11.57 vs c1pg 12.71 TECU, 105 issues, 783 cells"
+H5,oct2024,"gain of M1 over damped persistence, leads 1-6, storm phases >= -2 %",0.011366643684201816,-0.02481695788862659,0.044569880171777654,pass,"m1 8.09 vs damped_anomaly_train 8.18 TECU, 105 issues, 255 cells"
+H6,oct2024,"gain of M1 over diurnal persistence, leads 19-24, storm phases >= 10 %",0.07522064076160451,-0.3286891685632376,0.10418828036181293,fail,"m1 10.97 vs diurnal_persistence 11.87 TECU, 105 issues, 294 cells"
+H7,oct2024,"gain of M3 over M1, leads 12-24, storm phases >= 10 %, interval above 0, and above twice the seed spread",-0.00901300875139599,-0.023105720781747996,0.018991921622333874,fail,"M3 11.62 vs M1 11.52 TECU; seed-pair gains [-0.007, -0.014], spread 0.005"
+H8,extra,H5 and H6 hold in at least 2/3 of the additional storms,nan,nan,nan,not evaluable,0 additional storms scored (need 3)
